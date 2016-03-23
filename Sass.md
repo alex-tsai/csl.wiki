@@ -1,0 +1,1 @@
+sass --watch [file_name]
