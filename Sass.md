@@ -1,1 +1,1 @@
-sass --watch [file_name]
+sass --watch ../styles.scss
